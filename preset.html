@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Website Samples - TC Web Builder</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes slideInRight {
+            from { opacity: 0; transform: translateX(50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        .fade-in-up { animation: fadeInUp 0.8s ease-out; }
+        .slide-in-right { animation: slideInRight 1s ease-out; }
+        .hover-lift { transition: all 0.3s ease; }
+        .hover-lift:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+        .hover-scale { transition: transform 0.3s ease; }
+        .hover-scale:hover { transform: scale(1.05); }
+        
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold text-blue-600">TC Web Builder</div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#restaurant" class="text-gray-700 hover:text-blue-600 transition">Restaurant</a>
+                    <a href="#ecommerce" class="text-gray-700 hover:text-blue-600 transition">E-commerce</a>
+                    <a href="#service" class="text-gray-700 hover:text-blue-600 transition">Service</a>
+                    <a href="#education" class="text-gray-700 hover:text-blue-600 transition">Education</a>
+                    <a href="#healthcare" class="text-gray-700 hover:text-blue-600 transition">Healthcare</a>
+                    <a href="#all-presets" class="text-orange-600 hover:text-orange-700 transition font-semibold">View All Presets</a>
+                    <a href="#order-form" class="bg-orange-500 text-white px-4 py-2 rounded-lg hover:bg-orange-600 transition">
+                        Order Your Preset
+                    </a>
+                    <a href="demo1.html" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">
+                        Back to Main
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-20 bg-gradient-to-r from-blue-600 to-orange-500">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-white mb-6 fade-in-up">
+                Business Website Samples
+            </h1>
+            <p class="text-xl text-white mb-8 fade-in-up">
+                Professional websites designed for Kolkata businesses
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center fade-in-up">
+                <a href="tel:9330208490" class="bg-white text-blue-600 px-8 py-3 rounded-lg hover:bg-gray-100 transition text-lg font-semibold inline-block text-center">
+                    📞 Call: 9330208490
+                </a>
+                <a href="https://wa.me/9330208490?text=Hi%20TC%20Web%20Builder%2C%20I%20need%20a%20website" target="_blank" class="bg-green-500 text-white px-8 py-3 rounded-lg hover:bg-green-600 transition text-lg font-semibold inline-block text-center">
+                    💬 WhatsApp Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurant Website Sample -->
+    <section id="restaurant" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="slide-in-right">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Restaurant Website</h2>
+                    <h3 class="text-xl text-orange-600 font-bold mb-4">Perfect for: Food Businesses, Cafes, Restaurants</h3>
+                    <ul class="text-gray-600 space-y-3 mb-6">
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Online Menu Display</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Table Reservation System</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Food Delivery Integration</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Photo Gallery</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Customer Reviews</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Location Map</li>
+                    </ul>
+                    <div class="bg-orange-100 rounded-lg p-4 mb-6">
+                        <p class="text-orange-800 font-bold">Starting from ₹5000</p>
+                    </div>
+                    <a href="tel:9330208490" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition font-semibold inline-block">
+                        Order This Design
+                    </a>
+                </div>
+                <div class="fade-in-up">
+                    <img src="https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=600" 
+                         alt="Restaurant website sample" 
+                         class="rounded-2xl shadow-xl w-full hover-lift">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- E-commerce Website Sample -->
+    <section id="ecommerce" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in-up order-2 md:order-1">
+                    <img src="https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=600" 
+                         alt="E-commerce website sample" 
+                         class="rounded-2xl shadow-xl w-full hover-lift">
+                </div>
+                <div class="slide-in-right order-1 md:order-2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">E-commerce Store</h2>
+                    <h3 class="text-xl text-blue-600 font-bold mb-4">Perfect for: Retail Shops, Online Stores</h3>
+                    <ul class="text-gray-600 space-y-3 mb-6">
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Product Catalog</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Shopping Cart</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Payment Gateway</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Order Tracking</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Customer Accounts</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Inventory Management</li>
+                    </ul>
+                    <div class="bg-blue-100 rounded-lg p-4 mb-6">
+                        <p class="text-blue-800 font-bold">Starting from ₹7000</p>
+                    </div>
+                    <a href="tel:9330208490" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition font-semibold inline-block">
+                        Order This Design
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Business Website Sample -->
+    <section id="service" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="slide-in-right">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Service Business</h2>
+                    <h3 class="text-xl text-green-600 font-bold mb-4">Perfect for: Consultants, Agencies, Professionals</h3>
+                    <ul class="text-gray-600 space-y-3 mb-6">
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Service Listings</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Booking System</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Appointment Calendar</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Testimonials</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Portfolio Gallery</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Contact Forms</li>
+                    </ul>
+                    <div class="bg-green-100 rounded-lg p-4 mb-6">
+                        <p class="text-green-800 font-bold">Starting from ₹5000</p>
+                    </div>
+                    <a href="tel:9330208490" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition font-semibold inline-block">
+                        Order This Design
+                    </a>
+                </div>
+                <div class="fade-in-up">
+                    <img src="https://images.pexels.com/photos/3184460/pexels-photo-3184460.jpeg?auto=compress&cs=tinysrgb&w=600" 
+                         alt="Service business website sample" 
+                         class="rounded-2xl shadow-xl w-full hover-lift">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Website Sample -->
+    <section id="education" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in-up order-2 md:order-1">
+                    <img src="https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=600" 
+                         alt="Education website sample" 
+                         class="rounded-2xl shadow-xl w-full hover-lift">
+                </div>
+                <div class="slide-in-right order-1 md:order-2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Education Website</h2>
+                    <h3 class="text-xl text-purple-600 font-bold mb-4">Perfect for: Schools, Tutors, Training Centers</h3>
+                    <ul class="text-gray-600 space-y-3 mb-6">
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Course Listings</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Class Schedules</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Student Registration</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Online Learning</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Results Display</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Faculty Profiles</li>
+                    </ul>
+                    <div class="bg-purple-100 rounded-lg p-4 mb-6">
+                        <p class="text-purple-800 font-bold">Starting from ₹7000</p>
+                    </div>
+                    <a href="tel:9330208490" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition font-semibold inline-block">
+                        Order This Design
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Healthcare Website Sample -->
+    <section id="healthcare" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="slide-in-right">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Healthcare Website</h2>
+                    <h3 class="text-xl text-red-600 font-bold mb-4">Perfect for: Clinics, Hospitals, Doctors</h3>
+                    <ul class="text-gray-600 space-y-3 mb-6">
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Doctor Profiles</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Appointment Booking</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Services List</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Patient Portal</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Emergency Info</li>
+                        <li class="flex items-center"><span class="text-green-500 mr-2">✓</span> Health Tips Blog</li>
+                    </ul>
+                    <div class="bg-red-100 rounded-lg p-4 mb-6">
+                        <p class="text-red-800 font-bold">Starting from ₹7000</p>
+                    </div>
+                    <a href="tel:9330208490" class="bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition font-semibold inline-block">
+                        Order This Design
+                    </a>
+                </div>
+                <div class="fade-in-up">
+                    <img src="https://images.pexels.com/photos/3184451/pexels-photo-3184451.jpeg?auto=compress&cs=tinysrgb&w=600" 
+                         alt="Healthcare website sample" 
+                         class="rounded-2xl shadow-xl w-full hover-lift">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Presets Section -->
+    <section id="all-presets" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-12">All Website Presets</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover-lift">
+                    <img src="https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=400" 
+                         alt="Restaurant website" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-gray-900 mb-2">Restaurant Website</h3>
+                        <p class="text-gray-600 text-sm mb-4">Complete solution for food businesses with online ordering</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-orange-600 font-bold">₹5000</span>
+                            <a href="#order-form" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition text-sm">
+                                Order Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover-lift">
+                    <img src="https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=400" 
+                         alt="E-commerce website" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-gray-900 mb-2">E-commerce Store</h3>
+                        <p class="text-gray-600 text-sm mb-4">Full online store with payment integration</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-blue-600 font-bold">₹7000</span>
+                            <a href="#order-form" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition text-sm">
+                                Order Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover-lift">
+                    <img src="https://images.pexels.com/photos/3184460/pexels-photo-3184460.jpeg?auto=compress&cs=tinysrgb&w=400" 
+                         alt="Service business website" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-gray-900 mb-2">Service Business</h3>
+                        <p class="text-gray-600 text-sm mb-4">Professional website for service providers</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-green-600 font-bold">₹5000</span>
+                            <a href="#order-form" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition text-sm">
+                                Order Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover-lift">
+                    <img src="https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=400" 
+                         alt="Education website" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-gray-900 mb-2">Education Website</h3>
+                        <p class="text-gray-600 text-sm mb-4">Complete solution for schools and tutors</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-purple-600 font-bold">₹7000</span>
+                            <a href="#order-form" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition text-sm">
+                                Order Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover-lift">
+                    <img src="https://images.pexels.com/photos/3184451/pexels-photo-3184451.jpeg?auto=compress&cs=tinysrgb&w=400" 
+                         alt="Healthcare website" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-gray-900 mb-2">Healthcare Website</h3>
+                        <p class="text-gray-600 text-sm mb-4">Professional website for medical practices</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-red-600 font-bold">₹7000</span>
+                            <a href="#order-form" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition text-sm">
+                                Order Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover-lift">
+                    <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=400" 
+                         alt="Custom website" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="font-bold text-gray-900 mb-2">Custom Website</h3>
+                        <p class="text-gray-600 text-sm mb-4">Tailored solution for your unique business</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-gray-900 font-bold">₹10000</span>
+                            <a href="#order-form" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition text-sm">
+                                Order Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section id="order-form" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-12">Order Your Website Preset</h2>
+            <div class="max-w-2xl mx-auto">
+                <form class="bg-gray-50 rounded-xl p-8">
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <div class="flex items-center">
+                                <span class="text-2xl mr-3">📧</span>
+                                <div>
+                                    <p class="font-bold text-gray-900">Email</p>
+                                    <p class="text-gray-600">tanmedia@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <span class="text-2xl mr-3">📱</span>
+                                <div>
+                                    <p class="font-bold text-gray-900">Phone/WhatsApp</p>
+                                    <p class="text-gray-600">9330208490</p>
+                                </div>
+                            </div>
+                            <div class="mb-6">
+                                <label class="block text-gray-700 mb-2 font-semibold">Phone Number *</label>
+                                <input type="tel" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500" placeholder="9330208490">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 mb-2 font-semibold">Email Address</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500" placeholder="your@email.com">
+                        </div>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label class="block text-gray-700 mb-2 font-semibold">Business Name *</label>
+                            <input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500" placeholder="Your business name">
+                        </div>
+                    </div>
+                    <div class="mb-6">
+                        <label class="block text-gray-700 mb-2 font-semibold">Select Website Preset *</label>
+                        <select required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500">
+                            <option value="">Choose a preset...</option>
+                            <option value="restaurant">Restaurant Website - ₹5000</option>
+                            <option value="ecommerce">E-commerce Store - ₹7000</option>
+                            <option value="service">Service Business - ₹5000</option>
+                            <option value="education">Education Website - ₹7000</option>
+                            <option value="healthcare">Healthcare Website - ₹7000</option>
+                            <option value="custom">Custom Website - ₹10000</option>
+                        </select>
+                    </div>
+                    <div class="mb-6">
+                        <label class="block text-gray-700 mb-2 font-semibold">Additional Requirements</label>
+                        <textarea class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500 h-32" placeholder="Tell us about your specific needs..."></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="bg-orange-500 text-white px-8 py-4 rounded-lg hover:bg-orange-600 transition text-lg font-bold">
+                            🚀 Submit Order Request
+                        </button>
+                        <p class="text-gray-600 text-sm mt-4">We'll contact you within 2 hours to discuss your requirements</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-blue-600 to-orange-500">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">
+                Ready to Get Your Business Online?
+            </h2>
+            <p class="text-xl text-white mb-8">
+                Choose any design above or get a custom website for your business
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="tel:9330208490" class="bg-white text-blue-600 px-8 py-4 rounded-lg hover:bg-gray-100 transition text-lg font-bold inline-block text-center">
+                    📞 Call: 9330208490
+                </a>
+                <a href="https://wa.me/9330208490?text=Hi%20TC%20Web%20Builder%2C%20I%20need%20a%20website" target="_blank" class="bg-green-500 text-white px-8 py-4 rounded-lg hover:bg-green-600 transition text-lg font-bold inline-block text-center">
+                    💬 WhatsApp Now
+                </a>
+                <a href="demo1.html" class="bg-orange-500 text-white px-8 py-4 rounded-lg hover:bg-orange-600 transition text-lg font-bold inline-block text-center">
+                    🏠 Back to Main Site
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-xl font-bold mb-2">TC Web Builder</h3>
+            <p class="text-gray-400 mb-4">Professional Websites for Kolkata Businesses</p>
+            <p class="text-gray-500">© 2024 TC Web Builder. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
